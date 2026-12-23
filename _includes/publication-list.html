@@ -1,6 +1,6 @@
 {% comment %}
   Renders entries from _data/publications.yml, newest first.
-  Params: type (optional, "conference" | "journal"), selected (optional, true)
+  Params: type (optional, "conference" | "journal" | "preprint"), selected (optional, true)
 {% endcomment %}
 {% assign pubs = site.data.publications %}
 {% if include.type %}{% assign pubs = pubs | where: "type", include.type %}{% endif %}

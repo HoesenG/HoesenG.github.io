@@ -1,6 +1,6 @@
 # Publications shown on the home, Publications and CV pages.
 #   short:    venue tag, e.g. "FCCM"
-#   type:     conference | journal
+#   type:     conference | journal | preprint
 #   status:   optional, e.g. "Under Review"
 #   selected: true to show on the home page
 #   links:    optional list of { name, url }, e.g. paper, PDF, code, slides
@@ -14,6 +14,27 @@
   type: conference
   status: "Under Review"
   selected: true
+
+- title: "hls4ml-trainable: Generating On-Chip Training Hardware from Keras Models with hls4ml"
+  authors: ["M. B. Valentín", "R. Forelli", "Houxuan Guo", "E. Gindlesperger", "S. Ogrenci"]
+  venue: "arXiv preprint arXiv:2612.08425"
+  short: arXiv
+  year: 2026
+  type: preprint
+  selected: true
+  links:
+    - name: "arXiv"
+      url: "https://arxiv.org/abs/2612.08425"
+  bibtex: |
+    @misc{valentin2026hls4mltrainable,
+      title         = {hls4ml-trainable: generating on-chip training hardware from Keras models with hls4ml},
+      author        = {Blanco Valent{\'i}n, Manuel and Forelli, Ryan and Guo, Houxuan and Gindlesperger, Ethan and Ogrenci, Seda},
+      year          = {2026},
+      eprint        = {2612.08425},
+      archivePrefix = {arXiv},
+      primaryClass  = {cs.AR},
+      url           = {https://arxiv.org/abs/2612.08425}
+    }
 
 - title: "Toward Reconfigurable In-Pixel Computing: A Fault-Tolerant Design Flow for Machine Learning Accelerators"
   authors: ["Houxuan Guo", "M. B. Valentín", "X. He", "S. Ogrenci"]
